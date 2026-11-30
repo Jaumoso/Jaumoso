@@ -19,7 +19,7 @@ flowchart LR
 ```
 
 <!-- HOMELAB:START -->
-- 📦 **49** services running as Docker Compose stacks
+- 📦 **50** services running as Docker Compose stacks
 - 🧪 **72** more tried and retired (configs kept)
 - 🚀 **4** services built by me
 <!-- HOMELAB:END -->

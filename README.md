@@ -34,6 +34,7 @@ flowchart LR
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[Kalenda](https://github.com/Jaumoso/kalenda)** | Self-hosted web app to design and print personalised photo calendars | React · Fastify · Prisma · PostgreSQL · Playwright · Docker |
+| **[Goshuincho](https://github.com/Jaumoso/Goshuincho)** | SSelf-hosted PWA to log visits to Japanese shrines, temples and stations and the goshuin (御朱印) you collect | React · Django · Docker |
 | **[docker-picard](https://github.com/Jaumoso/docker-picard)** | MusicBrainz Picard in Docker, used from the browser against the music library on my server | Docker · noVNC · GitHub Actions → GHCR |
 | **[photo-watcher](https://github.com/Jaumoso/photo-watcher)** | Watches incoming folders and files photos and videos by capture date into the archive | Python · watchdog · Docker |
 
